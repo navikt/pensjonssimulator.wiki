@@ -8,7 +8,8 @@ Pensjonssimulator er en applikasjon som eksponerer APIer som er relatert til sim
 ## Simuler Alderspensjon
 ### Funksjonelt
 Returnerer årlig simulert beregning av alderspensjon fra folketrygden, gitt følgende input:
-* ønske om gradert uttak (uttaksgrad og tidspunkt) og dato for helt uttak
+* dato for helt uttak
+* optional: ønske om gradert uttak (uttaksgrad og tidspunkt)
 * parametre som trengs for å beregne garantipensjon, som:
     * "år i utlandet etter fylt 16 år"
     * om ektefelle/partner/samboer (EPS) har alderspensjon eller inntekt over 2G)
