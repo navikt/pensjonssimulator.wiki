@@ -20,7 +20,7 @@ Returnerer årlig simulert beregning av alderspensjon fra folketrygden, gitt fø
 
 Det er lagt opp til maks en periode med gradert uttak (i tillegg til dato for helt uttak)
 
-Resultatet er delt opp i inntektspensjon og garantipensjon. Garantitillegg er besluttet å ikke beregne (og dermed trenger vi heller ikke informasjon om sivilstand), siden det gjelder et veldig lavt antall personer
+Resultatet er delt opp i inntektspensjon og garantipensjon. Garantitillegg er besluttet å ikke beregne (og dermed trenger vi heller ikke informasjon om sivilstand), siden det gjelder et veldig lavt antall (og færre og færre) personer
 
 #### Nært Angitt Uttak (NAU)
 Dersom personen har for lav opptjening til å kunne starte uttak med gitt input, vil tjenesten returnere et forslag til alder for uttak av gradert alderspensjon, uttaksgrad og alder for uttak av hel alderspensjon. Ingen beregning for dette vil bli returnert. Forslaget er basert på en algoritme for å finne det vi i NAV har kalt "Nært Angitt Uttak" (NAU).
