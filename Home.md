@@ -29,6 +29,9 @@ Dersom personen har for lav opptjening til å kunne starte uttak med gitt input,
 [Swagger](https://pensjonssimulator.ekstern.dev.nav.no/swagger-ui/index.html#/alderspensjon-controller/simulerAlderspensjon)
 
 ## Simuler Folketrygdbeholdning
+### Funksjonelt
+### Teknisk
+[Swagger](https://pensjonssimulator.ekstern.dev.nav.no/swagger-ui/index.html#/beholdning-controller/simulerFolketrygdbeholdning)
 
 ## Tidligst Mulig Uttak (TMU)
 ### Funksjonelt
