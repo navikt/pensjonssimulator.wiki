@@ -7,7 +7,7 @@ Pensjonssimulator er en applikasjon som eksponerer APIer som er relatert til sim
 # Dok per API
 ## Simuler Alderspensjon
 ### Funksjonelt
-Returnerer årlig simulert beregning av alderspensjon fra folketrygden fra tidspunktet pensjonen endres, gitt følgende input:
+Returnerer årlig simulert beregning av alderspensjon fra folketrygden, gitt følgende input:
 * ønske om gradert uttak (uttaksgrad og tidspunkt) og dato for helt uttak
 * parametre som trengs for å beregne garantipensjon, som:
     * "år i utlandet etter fylt 16 år"
