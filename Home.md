@@ -23,7 +23,17 @@ Det er lagt opp til maks en periode med gradert uttak (i tillegg til dato for he
 Resultatet er delt opp i inntektspensjon og garantipensjon. Garantitillegg er besluttet å ikke beregne (og dermed trenger vi heller ikke informasjon om sivilstand), siden det gjelder et veldig lavt antall (og færre og færre) personer
 
 #### Nært Angitt Uttak (NAU)
-Dersom personen har for lav opptjening til å kunne starte uttak med gitt input, vil tjenesten returnere et forslag til alder for uttak av gradert alderspensjon, uttaksgrad og alder for uttak av hel alderspensjon. Ingen beregning for dette vil bli returnert. Forslaget er basert på en algoritme for å finne det vi i NAV har kalt "Nært Angitt Uttak" (NAU).
+Dersom personen har for lav opptjening til å kunne starte uttak med gitt input, vil tjenesten returnere et forslag til alder for uttak av gradert alderspensjon, uttaksgrad og alder for uttak av hel alderspensjon. Ingen beregning for dette vil bli returnert. Forslaget er basert på en algoritme for å finne det vi i NAV har kalt "Nært Angitt Uttak" (NAU). Algoritmen er i korthet slik:
+
+Finn to punkter i det 3-dimensjonale koordinatsystemet der aksene er alder for gradert uttak, uttaksgrad og alder for helt uttak.
+
+Det ene punktet er det som de angitte parameterne utgjør (det er ansett som det "beste" punktet, la oss kalle det "B").
+
+Det andre punktet er det "dårligste" punktet for gradert uttak, dvs. det med høyest alder og lavest uttaksgrad. Punktet er: alder for gradert uttak = 1 måned før 67 år, uttaksgrad = 20 %, alder for helt uttak = 67 år. La oss kalle punktet "D".
+
+Finn midtpunktet, "M", mellom de to punktene B og D, og simuler med parameterne som dette utgjør. Hvis vilkårsprøvingen gir avslag (pga. for lav opptjening), gjenta med midtpunktet mellom M og D. Hvis vilkårsprøvingen isteden gir innvilget, gjenta med midtpunktet mellom B og M (for å finne et bedre punkt nærmere B enn M). Fortsett inntil det ikke er flere punkter å forsøke.
+
+Ved å velge midtpunktene blir algoritmen et binærsøk, der maks. antall nødvendige forsøk (simuleringer) blir 6. Det er fordi 2 opphøyd i 6 er 64, som er mer enn det maksimale antall punkter (60). Dette antallet kommer av at laveste alder for gradert uttak er 62 år, og høyeste er 66 år 11 måneder, hvilket utgjør et spenn på 60 måneder.
 
 ### Teknisk
 [Swagger](https://pensjonssimulator.ekstern.dev.nav.no/swagger-ui/index.html#/alderspensjon-controller/simulerAlderspensjon)
