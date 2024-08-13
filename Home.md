@@ -40,6 +40,7 @@ Ved å velge midtpunktene blir algoritmen et binærsøk, der maks. antall nødve
 
 ## Simuler Folketrygdbeholdning
 ### Funksjonelt
+Tjenesten utleverer simulert folketrygdbeholdninger som tjenestepensjonsordningene trenger for å fastsette samordningsbeholdning som danner grunnlag for beregning av samordningsfradrag i offentlig tjenestepensjon
 ### Teknisk
 [Swagger](https://pensjonssimulator.ekstern.dev.nav.no/swagger-ui/index.html#/beholdning-controller/simulerFolketrygdbeholdning)
 
