@@ -49,6 +49,7 @@ Tjenesten utleverer simulert folketrygdbeholdninger som tjenestepensjonsordninge
 * Returnerer tidligst mulige uttakstidspunkt gitt input om ønsket uttaksgrad og ønsket uttakstidspunkt for helt uttak
 * Dersom man ikke har nok opptjening til å ta ut angitt uttaksgrad før helt uttak, vil tjenesten ikke returnere noe resultat
 * Responsen inneholder en liste, grunnen til det er at man i utgangspunktet så for seg å kunne returnere tidligst mulige uttakstidspunkt for alle mulige uttaksgrader, men i første versjon av tjenesten vil det kun være (maks) et element i listen, nemlig tidligst mulige uttakstidspunkt for angitt uttaksgrad.
+* Tidligst mulig uttak kan være avhengig av AFP Offentlig (for tidliguttak ved for lav opptjening), så om brukeren har eller kommer til å få rett til AFP Offentlig, kan datoen for når bruker har rett på AFP Offentlig sendes inn til tjenesten, og tjenesten vil da ta hensyn til det.
 ### Teknisk
 [Swagger](https://pensjonssimulator.ekstern.dev.nav.no/swagger-ui/index.html#/uttak-controller/tidligstMuligUttak)
 
