@@ -36,13 +36,13 @@ Finn midtpunktet, "M", mellom de to punktene B og D, og simuler med parameterne 
 Ved å velge midtpunktene blir algoritmen et binærsøk, der maks. antall nødvendige forsøk (simuleringer) blir 6. Det er fordi 2 opphøyd i 6 er 64, som er mer enn det maksimale antall punkter (60). Dette antallet kommer av at laveste alder for gradert uttak er 62 år, og høyeste er 66 år 11 måneder, hvilket utgjør et spenn på 60 måneder.
 
 ### Teknisk
-[Swagger](https://pensjonssimulator.ekstern.dev.nav.no/swagger-ui/index.html#/alderspensjon-controller/simulerAlderspensjon)
+[Swagger](https://navikt.github.io/pensjon-ekstern-api/api/alderspensjon/simulering2025/simulering2025.html#/alderspensjon-controller/simulerAlderspensjon)
 
 ## Simuler Folketrygdbeholdning
 ### Funksjonelt
 Tjenesten utleverer simulert folketrygdbeholdninger som tjenestepensjonsordningene trenger for å fastsette samordningsbeholdning som danner grunnlag for beregning av samordningsfradrag i offentlig tjenestepensjon
 ### Teknisk
-[Swagger](https://pensjonssimulator.ekstern.dev.nav.no/swagger-ui/index.html#/beholdning-controller/simulerFolketrygdbeholdning)
+[Swagger](https://navikt.github.io/pensjon-ekstern-api/api/alderspensjon/simulering2025/simulering2025.html#/beholdning-controller/simulerFolketrygdbeholdning)
 
 ## Tidligst Mulig Uttak (TMU)
 ### Funksjonelt
@@ -51,7 +51,7 @@ Tjenesten utleverer simulert folketrygdbeholdninger som tjenestepensjonsordninge
 * Responsen inneholder en liste, grunnen til det er at man i utgangspunktet så for seg å kunne returnere tidligst mulige uttakstidspunkt for alle mulige uttaksgrader, men i første versjon av tjenesten vil det kun være (maks) et element i listen, nemlig tidligst mulige uttakstidspunkt for angitt uttaksgrad.
 * Tidligst mulig uttak kan være avhengig av AFP Offentlig (for tidliguttak ved for lav opptjening), så om brukeren har eller kommer til å få rett til AFP Offentlig, kan datoen for når bruker har rett på AFP Offentlig sendes inn til tjenesten, og tjenesten vil da ta hensyn til det.
 ### Teknisk
-[Swagger](https://pensjonssimulator.ekstern.dev.nav.no/swagger-ui/index.html#/uttak-controller/tidligstMuligUttak)
+[Swagger](https://navikt.github.io/pensjon-ekstern-api/api/alderspensjon/simulering2025/simulering2025.html#/uttak-controller/tidligstMuligUttak)
 
 # Eksempler
 
