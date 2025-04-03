@@ -16,7 +16,7 @@ Følgende APIer er relevante for tjenestepensjonsordninger:
 ### Funksjonelt
 Returnerer simulert beregning av alderspensjon fra folketrygden for de født før 1963 (beregninger etter kapittel 19 og/eller kapittel 20 i folketrygdloven).
 ### Teknisk
-[Swagger](https://navikt.github.io/pensjon-ekstern-api/api/alderspensjon/simulering/simuler[Alderspensjon](https://navikt.github.io/pensjon-ekstern-api/api/alderspensjon/simulering/simulerAlderspensjonV3.html)
+[Swagger](https://navikt.github.io/pensjon-ekstern-api/api/alderspensjon/simulering/simulerAlderspensjonV3.html)
 ## Simuler folketrygdberegnet AFP etterfulgt av alderspensjon fra folketrygden
 ### Funksjonelt
 Returnerer simulert folketrygdberegnet AFP etterfulgt av alderspensjon fra folketrygden for brukere født før 1963 (beregninger etter kapittel 19 og/eller kapittel 20 i folketrygdloven). Kan brukes av tjenestepensjonsordninger for veiledning av sine medlemmer.
