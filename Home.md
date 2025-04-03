@@ -14,9 +14,12 @@ Følgende APIer er relevante for tjenestepensjonsordninger:
 # APIer for personer født før 1963
 ## Simuler alderspensjon fra folketrygden (V3)
 ### Funksjonelt
+Returnerer simulert beregning av alderspensjon fra folketrygden for de født før 1963 (beregninger etter kapittel 19 og/eller kapittel 20 i folketrygdloven).
 ### Teknisk
+[Swagger](https://navikt.github.io/pensjon-ekstern-api/api/alderspensjon/simulering/simuler[Alderspensjon](https://navikt.github.io/pensjon-ekstern-api/api/alderspensjon/simulering/simulerAlderspensjonV3.html)
 ## Simuler folketrygdberegnet AFP etterfulgt av alderspensjon fra folketrygden
 ### Funksjonelt
+Returnerer simulert folketrygdberegnet AFP etterfulgt av alderspensjon fra folketrygden for brukere født før 1963 (beregninger etter kapittel 19 og/eller kapittel 20 i folketrygdloven). Kan brukes av tjenestepensjonsordninger for veiledning av sine medlemmer.
 ### Teknisk
 
 # APIer for personer født fra og med 1963
@@ -65,6 +68,7 @@ Tjenesten utleverer simulert folketrygdbeholdninger som tjenestepensjonsordninge
 * Dersom man ikke har nok opptjening til å ta ut angitt uttaksgrad før helt uttak, vil tjenesten ikke returnere noe resultat
 * Responsen inneholder en liste, grunnen til det er at man i utgangspunktet så for seg å kunne returnere tidligst mulige uttakstidspunkt for alle mulige uttaksgrader, men i første versjon av tjenesten vil det kun være (maks) et element i listen, nemlig tidligst mulige uttakstidspunkt for angitt uttaksgrad.
 * Tidligst mulig uttak kan være avhengig av AFP Offentlig (for tidliguttak ved for lav opptjening), så om brukeren har eller kommer til å få rett til AFP Offentlig, kan datoen for når bruker har rett på AFP Offentlig sendes inn til tjenesten, og tjenesten vil da ta hensyn til det.
+* Det er også mulig å bruke APIet til å feks sjekke når man tidligst kan ta ut 100% alderspensjon fra folketrygden uavhengig av AFP Offentlig ved å spesifisere uttaksgrad 100 og ingen datoer (teknisk sett sette dato for ønsket helt uttak og dato for når brukeren vil ha rett til AFP Offentlig lik NULL).
 ### Teknisk
 [Swagger](https://navikt.github.io/pensjon-ekstern-api/api/alderspensjon/simulering2025/simulering2025.html#/uttak-controller/tidligstMuligUttak)
 
