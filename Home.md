@@ -1,11 +1,26 @@
 # Intro
-Pensjonssimulator er en applikasjon som eksponerer APIer som er relatert til simulering av alderspensjon for personer født fra og med 1963:
-* Simuler Alderspensjon
-* Simuler Folketrygdbeholdning
-* Tidligst Mulig Uttak (TMU)
+Pensjonssimulator er en applikasjon som eksponerer APIer som er relatert til simulering av alderspensjon.
 
-# Dok per API
-## Simuler Alderspensjon
+Følgende APIer er relevante for tjenestepensjonsordninger:
+
+* For personer født før 1963:
+    * Simuler alderspensjon fra folketrygden (V3)
+    * Simuler folketrygdberegnet AFP etterfulgt av alderspensjon fra folketrygden
+* For personer født fra og med 1963:
+    * Simuler alderspensjon fra folketrygden (V4)
+    * Simuler folketrygdbeholdning
+    * Tidligst Mulig Uttak (TMU)
+
+# APIer for personer født før 1963
+## Simuler alderspensjon fra folketrygden (V3)
+### Funksjonelt
+### Teknisk
+## Simuler folketrygdberegnet AFP etterfulgt av alderspensjon fra folketrygden
+### Funksjonelt
+### Teknisk
+
+# APIer for personer født fra og med 1963
+## Simuler alderspensjon fra folketrygden (V4)
 ### Funksjonelt
 Returnerer årlig simulert beregning av alderspensjon fra folketrygden, gitt følgende input:
 * dato for helt uttak
