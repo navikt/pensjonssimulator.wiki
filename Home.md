@@ -21,6 +21,7 @@ Returnerer simulert beregning av alderspensjon fra folketrygden for de født fø
 ### Funksjonelt
 Returnerer simulert folketrygdberegnet AFP etterfulgt av alderspensjon fra folketrygden for brukere født før 1963 (beregninger etter kapittel 19 og/eller kapittel 20 i folketrygdloven). Kan brukes av tjenestepensjonsordninger for veiledning av sine medlemmer.
 ### Teknisk
+[Swagger](https://navikt.github.io/pensjon-ekstern-api/api/alderspensjon/simuler-afp-etterfulgt-av-alder/afpogalder.html#/afp-etterfulgt-av-alderspensjon-controller/simulerAfpEtterfulgtAvAlderspensjonV0)
 
 # APIer for personer født fra og med 1963
 ## Simuler alderspensjon fra folketrygden (V4)
